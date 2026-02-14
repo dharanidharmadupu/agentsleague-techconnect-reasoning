@@ -1,0 +1,49 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# WanderLux Social — .gitignore
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Environment & secrets — NEVER commit
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Content drafts & scheduled posts (may contain sensitive content)
+data/content_drafts/
+data/linkedin_scheduled/
+data/evaluation_results/
+data/evaluation_data/
+data/metrics_logs/
+
+# Debug & logs
+*.log
+debugpy/
+
+# Test output
+.pytest_cache/
+htmlcov/
+.coverage

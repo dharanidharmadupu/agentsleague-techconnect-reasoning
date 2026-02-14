@@ -1,0 +1,142 @@
+{
+  "industry_trends_2026": [
+    {
+      "trend": "AI-Personalized Itineraries",
+      "category": "technology",
+      "description": "Travelers expect AI-powered trip customization. 67% of luxury travelers prefer brands that use AI to personalize recommendations based on past behavior and preferences.",
+      "relevance_to_wanderlux": "Aligns with our curated itinerary model. Content angle: 'Technology meets the human touch — how WanderLux blends AI insights with local expertise.'",
+      "content_ideas": ["Behind-the-scenes of how we craft itineraries", "AI + human curation infographic", "Interactive quiz: 'What's your WanderLux travel personality?'"]
+    },
+    {
+      "trend": "Regenerative Travel",
+      "category": "sustainability",
+      "description": "Moving beyond 'sustainable' to 'regenerative' — travel that actively improves destinations. 78% of Gen Z and Millennial travelers say they'd pay more for regenerative experiences.",
+      "relevance_to_wanderlux": "Directly supports our sustainability differentiator. Content angle: 'Every WanderLux journey leaves the destination better than we found it.'",
+      "content_ideas": ["Coral reef restoration Maldives content", "Tree planting in Bhutan stories", "Maasai community partnership spotlight"]
+    },
+    {
+      "trend": "Slow Travel Renaissance",
+      "category": "experience",
+      "description": "Counter-reaction to bucket-list rushing. Travelers want deeper, longer stays in fewer places. Stays of 7+ nights up 34% year-over-year in luxury segment.",
+      "relevance_to_wanderlux": "Perfect fit for our 7-14 day curated trips. Content angle: 'Don't just visit — inhabit. The WanderLux art of slow travel.'",
+      "content_ideas": ["Slow Travel Sunday content series", "7-day immersion vs. 7-country sprint comparison", "Guest stories of transformative long stays"]
+    },
+    {
+      "trend": "Wellness-Integrated Travel",
+      "category": "wellness",
+      "description": "Wellness is no longer a separate trip category — travelers want it woven into every journey. Yoga, meditation, nutrition, and digital detox are expected amenities, not extras.",
+      "relevance_to_wanderlux": "Expands our wellness retreat offerings. Content angle: 'Wellness isn't a destination — it's how we travel.'",
+      "content_ideas": ["Morning yoga in Kyoto temple garden reel", "Digital detox challenge series", "Wellness travel tips carousel"]
+    },
+    {
+      "trend": "Solo Luxury Travel",
+      "category": "demographics",
+      "description": "Solo luxury travel up 42% since 2024. Driven by empowered professionals (primarily women 35-50) seeking personal growth and independence through travel.",
+      "relevance_to_wanderlux": "Opportunity to expand beyond couples/groups. Content angle: 'The bravest journeys begin with a party of one.'",
+      "content_ideas": ["Solo traveler spotlight series", "Safety and confidence tips for solo luxury travel", "Small-group tours for solo travelers"]
+    },
+    {
+      "trend": "Culinary Immersion Experiences",
+      "category": "experience",
+      "description": "Food has become the #1 travel motivator for 44% of luxury travelers. Farm-to-table, cooking classes, and local food markets are must-have itinerary items.",
+      "relevance_to_wanderlux": "Strengthens our cultural immersion pillar. Content angle: 'Taste the world — one dish, one story, one culture at a time.'",
+      "content_ideas": ["Chef interview reels", "Food market walking tour vlogs", "Recipe cards from WanderLux destinations"]
+    },
+    {
+      "trend": "Climate-Conscious Booking",
+      "category": "sustainability",
+      "description": "52% of travelers now check a brand's carbon policy before booking. Carbon labeling on trips (like nutrition labels) is becoming expected in the luxury segment.",
+      "relevance_to_wanderlux": "Validates our carbon-offset program. Content angle: 'Every WanderLux journey comes with a carbon label — because transparency is the new luxury.'",
+      "content_ideas": ["Our carbon offset story", "Infographic: WanderLux sustainability by the numbers", "Partner eco-lodge features"]
+    },
+    {
+      "trend": "Micro-Adventure Add-ons",
+      "category": "experience",
+      "description": "Luxury travelers want optional adrenaline elements within a comfort-centric trip. Short adventure add-ons (glacier hikes, zip-lining, night dives) boost booking conversion by 28%.",
+      "relevance_to_wanderlux": "Bridges our luxury and adventure pillars. Content angle: 'Luxury with a heartbeat — because comfort and courage aren't opposites.'",
+      "content_ideas": ["Adrenaline moment reels", "Poll: 'Would you add this to your trip?'", "Adventure tier comparison posts"]
+    }
+  ],
+  "competitor_landscape": {
+    "luxury_segment_benchmarks": {
+      "average_engagement_rate_instagram": "3.2%",
+      "average_engagement_rate_tiktok": "5.8%",
+      "top_performing_content_types": ["Destination reveal reels", "Guest UGC reposts", "Behind-the-scenes stories", "Sustainability impact posts"],
+      "posting_frequency_leaders": "1-2 posts/day on Instagram, 3-5 tweets/day, 3-4 TikToks/week"
+    },
+    "content_gaps_to_exploit": [
+      "Most competitors underinvest in LinkedIn thought-leadership — opportunity to own the 'sustainable luxury travel' conversation",
+      "Few brands do genuine behind-the-scenes content — WanderLux team stories could differentiate",
+      "Competitor TikTok content is often repurposed Instagram — original TikTok-first content will stand out",
+      "Wellness-travel integration is rarely covered authentically — opportunity for WanderLux wellness series"
+    ]
+  },
+  "seasonal_campaigns_2026": [
+    {
+      "campaign": "New Year, New Horizons",
+      "period": "January 1 - January 31",
+      "theme": "Kick off the year with the trip you've been dreaming about",
+      "primary_destinations": ["Iceland (Northern Lights)", "Serengeti (dry season)", "Maldives"],
+      "key_hashtags": ["#NewHorizons2026", "#WanderLux2026", "#DreamTripAwaits"],
+      "cta": "Book your 2026 dream journey — early bird pricing available through January 31."
+    },
+    {
+      "campaign": "Valentine's Wanderlust",
+      "period": "February 1 - February 28",
+      "theme": "Love stories written in passport stamps",
+      "primary_destinations": ["Santorini", "Amalfi Coast", "Maldives"],
+      "key_hashtags": ["#LoveAndWanderlust", "#WanderLuxValentines", "#RomanticEscapes"],
+      "cta": "Surprise your partner with a WanderLux couples' getaway. Custom romantic itineraries available."
+    },
+    {
+      "campaign": "Earth Month: Travel That Gives Back",
+      "period": "April 1 - April 30",
+      "theme": "Every journey should leave the world a little better",
+      "primary_destinations": ["Bhutan", "New Zealand", "Norwegian Fjords"],
+      "key_hashtags": ["#TravelThatGivesBack", "#RegenerativeTravel", "#EarthMonth2026"],
+      "cta": "Join our Earth Month pledge — book a regenerative trip and we'll double our carbon offset."
+    },
+    {
+      "campaign": "Summer of Wonder",
+      "period": "June 1 - August 31",
+      "theme": "The world is wide open — where will your wonder take you?",
+      "primary_destinations": ["Norwegian Fjords", "Iceland (midnight sun)", "Patagonia", "New Zealand"],
+      "key_hashtags": ["#SummerOfWonder", "#WanderLuxSummer", "#EndlessSummer"],
+      "cta": "Summer 2026 itineraries are live. Book now for preferred lodge availability."
+    },
+    {
+      "campaign": "Autumn Soul",
+      "period": "September 1 - November 30",
+      "theme": "Fall into a journey that feeds your soul",
+      "primary_destinations": ["Kyoto (autumn leaves)", "Bhutan", "Serengeti"],
+      "key_hashtags": ["#AutumnSoul", "#FallWanderlust", "#WanderLuxAutumn"],
+      "cta": "Shoulder-season magic at shoulder-season value. Explore autumn itineraries."
+    }
+  ],
+  "past_campaign_performance": [
+    {
+      "campaign": "Valentine's Wanderlust 2025",
+      "period": "February 2025",
+      "top_post": "Instagram carousel: '5 Ways to Say I Love You in 5 Countries' — 12.4K likes, 892 shares, 3.8% engagement",
+      "lessons_learned": "Carousel format outperformed single images 3:1. Questions in captions drove 2x comments. Maldives content performed best among destinations.",
+      "total_reach": "1.2M across platforms",
+      "bookings_attributed": 47
+    },
+    {
+      "campaign": "Summer of Wonder 2025",
+      "period": "June-August 2025",
+      "top_post": "TikTok: 'POV: Your alarm is a Norwegian waterfall' — 2.3M views, 184K likes",
+      "lessons_learned": "TikTok original content vastly outperformed repurposed Instagram reels. POV format resonated strongly. Morning/alarm concepts drove highest engagement.",
+      "total_reach": "8.7M across platforms",
+      "bookings_attributed": 203
+    },
+    {
+      "campaign": "Autumn Soul 2025",
+      "period": "Sep-Nov 2025",
+      "top_post": "LinkedIn article: 'Why Bhutan's Happiness Model Is the Future of Luxury Travel' — 45K impressions, 1.2K reactions",
+      "lessons_learned": "LinkedIn thought-leadership drove highest quality leads. Bhutan + sustainability angle resonated with high-net-worth audience. Long-form content outperformed short posts 2:1 on LinkedIn.",
+      "total_reach": "3.1M across platforms",
+      "bookings_attributed": 89
+    }
+  ]
+}

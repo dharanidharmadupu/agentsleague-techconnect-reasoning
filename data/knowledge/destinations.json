@@ -1,0 +1,212 @@
+{
+  "destinations": [
+    {
+      "name": "Patagonia, Argentina & Chile",
+      "region": "South America",
+      "category": ["adventure", "nature", "photography"],
+      "best_months": ["October", "November", "December", "January", "February", "March"],
+      "description": "A vast wilderness of glaciers, jagged peaks, and pristine lakes at the southern tip of South America. Torres del Paine and Los Glaciares National Parks offer some of Earth's most dramatic landscapes.",
+      "key_experiences": [
+        "Multi-day W Trek through Torres del Paine with luxury glamping",
+        "Perito Moreno Glacier kayaking and ice trekking",
+        "Horseback riding with local gauchos across the steppe",
+        "Wildlife watching: guanacos, condors, pumas",
+        "Estancia stays with traditional Argentine asado dinners"
+      ],
+      "wanderlux_lodges": ["Patagonia EcoLodge (Torres del Paine)", "Estancia Cristina Private Reserve"],
+      "average_trip_cost_usd": 8500,
+      "trip_duration_days": "8-12",
+      "sustainability_notes": "All treks follow Leave No Trace principles. Partner with local conservation organizations for puma protection. Carbon-offset included.",
+      "insider_tip": "Visit in November for spring wildflowers and fewer crowds than the December-February peak.",
+      "sample_caption": "Where the wind sculpts stone into cathedral spires, and glaciers crack like thunder beneath infinite skies. This is Patagonia — raw, untamed, and utterly magnificent. 🏔️"
+    },
+    {
+      "name": "Iceland",
+      "region": "Europe / Nordic",
+      "category": ["adventure", "nature", "wellness", "photography"],
+      "best_months": ["June", "July", "August", "September", "October", "February", "March"],
+      "description": "The land of fire and ice, where volcanic landscapes meet glacial rivers, geothermal hot springs steam under the Northern Lights, and midnight sun illuminates summer nights.",
+      "key_experiences": [
+        "Northern Lights luxury lodge experience (Sep-Mar)",
+        "Golden Circle private tour with geothermal bathing",
+        "Ice cave exploration inside Vatnajökull glacier",
+        "Snorkeling between tectonic plates at Silfra fissure",
+        "Midnight sun photography expedition (Jun-Jul)",
+        "Geothermal spa circuits and wellness retreats"
+      ],
+      "wanderlux_lodges": ["Aurora Retreat (South Coast)", "Highland Haven Geothermal Lodge"],
+      "average_trip_cost_usd": 7200,
+      "trip_duration_days": "6-10",
+      "sustainability_notes": "100% renewable energy at all partner lodges. Support local Icelandic horse preservation. Zero single-use plastics policy.",
+      "insider_tip": "For Northern Lights, skip Reykjavik — our South Coast lodge has zero light pollution and a private aurora alert system.",
+      "sample_caption": "In Iceland, the earth breathes — steam rises from ancient lava fields, waterfalls thunder into moss-carpeted canyons, and the sky dances in green and violet. 🌌"
+    },
+    {
+      "name": "Amalfi Coast, Italy",
+      "region": "Europe / Mediterranean",
+      "category": ["culture", "relaxation", "food", "romance"],
+      "best_months": ["April", "May", "June", "September", "October"],
+      "description": "A UNESCO World Heritage coastline where pastel villages cling to dramatic cliffs above the turquoise Tyrrhenian Sea. A sensory feast of Italian cuisine, limoncello, and la dolce vita.",
+      "key_experiences": [
+        "Private yacht charter along the coast with stops in Positano and Ravello",
+        "Cooking class with a Michelin-starred chef using local ingredients",
+        "Path of the Gods (Sentiero degli Dei) guided hike",
+        "Limoncello making in a centuries-old Amalfi lemon grove",
+        "Private wine tasting in Ravello's Villa Cimbrone gardens"
+      ],
+      "wanderlux_lodges": ["Villa WanderLux Positano", "Ravello Garden Suite"],
+      "average_trip_cost_usd": 9200,
+      "trip_duration_days": "5-8",
+      "sustainability_notes": "Partner with local fishing cooperatives for sustainable seafood experiences. Support artisan ceramics workshops. Low-emission boat transfers.",
+      "insider_tip": "September is the sweet spot — warm seas, thinner crowds, and the grape harvest adds magic to every vineyard visit.",
+      "sample_caption": "Sunlight dripping like honey over Positano's pastel cascades, the salt-kissed breeze carrying notes of basil and fresh-baked focaccia. This is la dolce vita, and it's calling your name. 🍋🌊"
+    },
+    {
+      "name": "Kyoto, Japan",
+      "region": "Asia / East Asia",
+      "category": ["culture", "nature", "wellness", "photography"],
+      "best_months": ["March", "April", "October", "November"],
+      "description": "Japan's cultural heart — a city of 2,000 temples, bamboo groves, geisha traditions, and exquisite seasonal beauty. From cherry blossoms to crimson autumn leaves, Kyoto is poetry in motion.",
+      "key_experiences": [
+        "Private dawn visit to Fushimi Inari shrine (before crowds)",
+        "Traditional tea ceremony with a certified tea master",
+        "Arashiyama bamboo grove and monkey park exploration",
+        "Geisha district evening walk with cultural guide",
+        "Kaiseki dinner at a 200-year-old ryokan",
+        "Cherry blossom picnic along the Philosopher's Path (spring)"
+      ],
+      "wanderlux_lodges": ["Machiya Heritage House (Gion)", "Arashiyama Zen Retreat"],
+      "average_trip_cost_usd": 7800,
+      "trip_duration_days": "7-10",
+      "sustainability_notes": "Support preservation of historic machiya townhouses. Partner with local artisans for authentic craft experiences. Promote slow travel by rail.",
+      "insider_tip": "Book our dawn Fushimi Inari experience — you'll have the iconic torii gates nearly to yourself before the 9 AM tourist rush.",
+      "sample_caption": "Ten thousand vermilion gates ascending into the mist. A single monk's bell echoing through ancient cedar. In Kyoto, time doesn't pass — it layers. 🎋"
+    },
+    {
+      "name": "Maldives",
+      "region": "South Asia / Indian Ocean",
+      "category": ["relaxation", "romance", "wellness", "nature"],
+      "best_months": ["November", "December", "January", "February", "March", "April"],
+      "description": "A constellation of 1,190 coral islands scattered across the Indian Ocean, the Maldives is the ultimate expression of tropical luxury — overwater villas, pristine reefs, and sunsets that redefine beauty.",
+      "key_experiences": [
+        "Overwater villa with glass floor and private infinity pool",
+        "Night snorkeling with bioluminescent plankton",
+        "Private sandbank dinner under a canopy of stars",
+        "Coral reef restoration volunteering experience",
+        "Sunrise yoga and Ayurvedic spa treatments",
+        "Dolphin watching sunset cruise"
+      ],
+      "wanderlux_lodges": ["WanderLux Overwater Retreat (North Malé Atoll)"],
+      "average_trip_cost_usd": 12000,
+      "trip_duration_days": "5-7",
+      "sustainability_notes": "Coral reef restoration program with marine biologist. Solar-powered resort facilities. No single-use plastics. Marine sanctuary partnership.",
+      "insider_tip": "Request our bioluminescent plankton night snorkel — it's like swimming through liquid starlight. Only available during new moon phases.",
+      "sample_caption": "Where the ocean floor glows beneath your feet, and the horizon dissolves into liquid gold at sunset. The Maldives isn't a destination — it's a dream you walk into. 🌊✨"
+    },
+    {
+      "name": "Serengeti, Tanzania",
+      "region": "Africa / East Africa",
+      "category": ["adventure", "nature", "photography", "culture"],
+      "best_months": ["June", "July", "August", "September", "October", "January", "February"],
+      "description": "The world's greatest wildlife theater — 30,000 km² of golden savanna where the Great Migration unfolds in an endless cycle of life, and the Big Five roam beneath vast African skies.",
+      "key_experiences": [
+        "Private hot-air balloon safari at dawn over the migration",
+        "Big Five game drives with expert Maasai naturalist guides",
+        "Great Migration river crossing (Jul-Oct)",
+        "Maasai village cultural immersion and beading workshop",
+        "Luxury tented camp under the Milky Way",
+        "Photography masterclass with a National Geographic contributor"
+      ],
+      "wanderlux_lodges": ["Serengeti WanderLux Camp (mobile, follows migration)", "Ngorongoro Crater Lodge"],
+      "average_trip_cost_usd": 11500,
+      "trip_duration_days": "7-12",
+      "sustainability_notes": "Revenue sharing with Maasai communities. Anti-poaching patrols supported. Solar-powered camps. Wildlife conservation fund contribution per guest.",
+      "insider_tip": "Our mobile camp literally follows the Great Migration — you'll wake up to the sound of a million wildebeest crossing the plains outside your tent.",
+      "sample_caption": "Dawn breaks over the Serengeti, painting the sky in amber and rose. A lioness stretches on a sun-warmed kopje as a river of wildebeest flows to the horizon. This is Africa's heartbeat. 🦁"
+    },
+    {
+      "name": "Norwegian Fjords",
+      "region": "Europe / Nordic",
+      "category": ["adventure", "nature", "photography", "wellness"],
+      "best_months": ["May", "June", "July", "August", "September"],
+      "description": "Carved by ancient glaciers, Norway's fjords are nature's masterpiece — towering cliff walls plunging into mirror-still waters, waterfalls cascading from snow-capped peaks, and villages frozen in time.",
+      "key_experiences": [
+        "Private fjord cruise through Geirangerfjord and Nærøyfjord",
+        "Trolltunga cliff hike with professional mountain guide",
+        "Sea kayaking through narrow fjord passages",
+        "Stave church and Viking history walking tour",
+        "Midnight sun coastal sailing (Jun-Jul)",
+        "Farm-to-table dining at a cliffside Norwegian inn"
+      ],
+      "wanderlux_lodges": ["Fjordside Glass Cabin (Hardangerfjord)", "Lofoten Islands Arctic Lodge"],
+      "average_trip_cost_usd": 8800,
+      "trip_duration_days": "7-10",
+      "sustainability_notes": "Electric boats for fjord cruises. Locally-sourced organic meals. Certified sustainable tourism operator. Reforestation partnership.",
+      "insider_tip": "Skip the cruise ships — our private electric boat cruise through Nærøyfjord is silent, sustainable, and you'll have the UNESCO waterway almost to yourselves.",
+      "sample_caption": "The fjord holds its breath. A waterfall whispers down a thousand-meter cliff into water so still it mirrors the sky. In Norway, silence is the greatest luxury. 🏔️💧"
+    },
+    {
+      "name": "New Zealand",
+      "region": "Oceania",
+      "category": ["adventure", "nature", "photography", "culture"],
+      "best_months": ["October", "November", "December", "January", "February", "March"],
+      "description": "A land of staggering diversity — from volcanic plateaus and ancient rainforests to fiords, glaciers, and Maori cultural treasures. New Zealand packs every landscape on Earth into two spectacular islands.",
+      "key_experiences": [
+        "Milford Sound overnight cruise with stargazing",
+        "Tongariro Alpine Crossing guided trek",
+        "Maori cultural experience with hangi feast",
+        "Helicopter landing on Franz Josef Glacier",
+        "Hobbiton movie set private after-hours tour",
+        "Bungee jumping at Kawarau Bridge (adventure option)"
+      ],
+      "wanderlux_lodges": ["Queenstown Lakefront Lodge", "Fiordland Wilderness Retreat"],
+      "average_trip_cost_usd": 9500,
+      "trip_duration_days": "10-14",
+      "sustainability_notes": "DOC (Department of Conservation) partnership. Predator-free sanctuary support. Carbon-neutral domestic flights. Maori community tourism revenue sharing.",
+      "insider_tip": "Our Milford Sound overnight cruise means you experience the fiord after the day-trip boats leave — watching dolphins play at sunset in near-solitude.",
+      "sample_caption": "From volcanic fire to glacial ice, from ancient Maori legends to adrenaline-soaked gorges — New Zealand doesn't just have it all, it reinvents what 'all' means. 🌿🗻"
+    },
+    {
+      "name": "Santorini, Greece",
+      "region": "Europe / Mediterranean",
+      "category": ["romance", "culture", "food", "relaxation", "photography"],
+      "best_months": ["April", "May", "June", "September", "October"],
+      "description": "A crescent of volcanic cliffs crowned with iconic white-and-blue villages overlooking one of the world's most spectacular calderas. Santorini is where myth, beauty, and Mediterranean magic converge.",
+      "key_experiences": [
+        "Private sunset catamaran sail around the caldera",
+        "Wine tasting at volcanic vineyards (Assyrtiko grapes)",
+        "Caldera-view couples' spa treatment",
+        "Ancient Akrotiri archaeological site private tour",
+        "Cooking class featuring fresh-caught seafood and local produce",
+        "Photography tour of Oia's blue domes at golden hour"
+      ],
+      "wanderlux_lodges": ["Caldera Edge Suite (Oia)", "Fira Sunset Villa"],
+      "average_trip_cost_usd": 8200,
+      "trip_duration_days": "5-7",
+      "sustainability_notes": "Water conservation program at all partner properties. Support of local vineyard preservation. Plastic-free transfers. Marine ecosystem protection.",
+      "insider_tip": "Forget the Oia sunset crowds — our Caldera Edge Suite has a private terrace with the same view. Champagne included, crowds not.",
+      "sample_caption": "Blue domes catching the last light, the caldera blazing in amber and violet, the Aegean whispering ancient stories below. In Santorini, every sunset is a masterpiece. 🇬🇷🌅"
+    },
+    {
+      "name": "Bhutan",
+      "region": "Asia / South Asia",
+      "category": ["culture", "wellness", "nature", "photography"],
+      "best_months": ["March", "April", "May", "September", "October", "November"],
+      "description": "The last Shangri-La — a Himalayan kingdom where Gross National Happiness matters more than GDP, ancient monasteries cling to impossible cliffsides, and pristine forests shelter rare wildlife.",
+      "key_experiences": [
+        "Tiger's Nest Monastery (Paro Taktsang) sunrise hike",
+        "Multi-day trek through the Haa Valley with local guides",
+        "Traditional Bhutanese archery with village locals",
+        "Hot stone bath and traditional healing experience",
+        "Tshechu festival attendance (seasonal)",
+        "Meditation retreat at a remote mountain monastery"
+      ],
+      "wanderlux_lodges": ["Paro Valley Heritage Lodge", "Punakha Riverside Retreat"],
+      "average_trip_cost_usd": 9800,
+      "trip_duration_days": "8-12",
+      "sustainability_notes": "Bhutan's mandatory sustainable development fee supports free healthcare and education. Carbon-negative country. WanderLux adds tree-planting for every guest.",
+      "insider_tip": "Time your visit with a Tshechu festival — the masked dances and local celebrations offer one of the most authentic cultural experiences left on Earth.",
+      "sample_caption": "A monastery hangs on the edge of the impossible, prayer flags snapping in Himalayan wind, monks chanting in a kingdom that measures wealth in happiness. Welcome to Bhutan. 🙏🏔️"
+    }
+  ]
+}

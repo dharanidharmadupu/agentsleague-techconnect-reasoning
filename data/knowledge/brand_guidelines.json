@@ -1,0 +1,112 @@
+{
+  "brand_identity": {
+    "name": "WanderLux Travel",
+    "tagline": "Where luxury meets the wild — unforgettable journeys crafted for the curious soul.",
+    "founded": 2018,
+    "headquarters": "San Francisco, CA",
+    "mission": "To create transformative travel experiences that connect modern explorers with the world's most extraordinary places while preserving them for future generations.",
+    "vision": "A world where travel enriches both the traveler and the destination.",
+    "core_values": [
+      "Authenticity — genuine local experiences over tourist traps",
+      "Sustainability — every journey leaves a positive footprint",
+      "Excellence — meticulous attention to detail in every itinerary",
+      "Connection — bridging cultures through meaningful encounters",
+      "Adventure — pushing boundaries while maintaining comfort"
+    ]
+  },
+  "visual_identity": {
+    "primary_colors": {
+      "deep_ocean_blue": {"hex": "#1B3A5C", "usage": "Primary brand color, headers, CTAs"},
+      "sunset_gold": {"hex": "#D4A847", "usage": "Accent color, highlights, premium elements"},
+      "cloud_white": {"hex": "#F5F0EB", "usage": "Backgrounds, clean spaces, text on dark"}
+    },
+    "secondary_colors": {
+      "forest_green": {"hex": "#2D5F3E", "usage": "Sustainability content, nature themes"},
+      "terracotta": {"hex": "#C67B4E", "usage": "Cultural content, warmth accents"},
+      "slate_gray": {"hex": "#6B7B8D", "usage": "Body text, subtle UI elements"}
+    },
+    "typography": {
+      "headings": "Playfair Display — elegant serif for luxury feel",
+      "body": "Open Sans — clean, readable for body copy",
+      "accent": "Montserrat — modern sans-serif for CTAs and captions"
+    },
+    "photography_style": [
+      "Natural lighting preferred; golden hour and blue hour shots",
+      "Human subjects should feel candid, not posed",
+      "Landscapes should evoke scale and wonder",
+      "Food and cultural details shot in close-up with shallow depth of field",
+      "Aerial/drone shots for destination reveals",
+      "Minimum resolution: 2400x1600px for social media"
+    ],
+    "logo_usage": [
+      "Always use approved logo files — never stretch or recolor",
+      "Minimum clear space: 1x the height of the 'W' in WanderLux",
+      "On dark backgrounds: use Cloud White logo variant",
+      "On light backgrounds: use Deep Ocean Blue logo variant",
+      "Never place logo over busy imagery without a semi-transparent overlay"
+    ]
+  },
+  "voice_and_tone": {
+    "brand_voice": "Warm, aspirational, knowledgeable, and authentic. We speak as a trusted friend who has traveled the world and wants to share the magic.",
+    "tone_by_platform": {
+      "instagram": "Dreamy, poetic, visual. Use sensory language. Emojis: moderate (🌅✨🗺️). Always end with a question or CTA.",
+      "facebook": "Storytelling-focused, community-oriented. Longer narratives. Encourage sharing and comments.",
+      "x_twitter": "Witty, concise, punchy. Show personality. Use threads for longer stories. Engage with trends.",
+      "linkedin": "Professional, insightful, thought-leadership. Focus on industry trends, sustainability, partnerships.",
+      "tiktok": "Energetic, fun, trend-aware. Hook immediately. Use popular audio. Authentic and unfiltered."
+    },
+    "language_guidelines": [
+      "Use active voice over passive voice",
+      "Use 'you' and 'your' to speak directly to the audience",
+      "Incorporate sensory details: sights, sounds, textures, aromas, tastes",
+      "Avoid clichés: 'hidden gem', 'off the beaten path', 'best-kept secret' — use fresh language",
+      "Never use 'cheap' — say 'exceptional value' or 'accessible luxury'",
+      "Never use 'tourist' — say 'traveler', 'explorer', or 'guest'",
+      "Be culturally sensitive — research local customs and naming conventions",
+      "Use inclusive language that welcomes all travelers"
+    ],
+    "hashtag_strategy": {
+      "branded_always": ["#WanderLux", "#WanderLuxTravel", "#LuxuryMeetsWild"],
+      "campaign_hashtags": ["#WanderLuxMoments", "#CraftedJourneys", "#TravelWithPurpose"],
+      "platform_rules": {
+        "instagram": "20-30 hashtags, mix branded + niche + trending",
+        "x_twitter": "1-3 max, only highly relevant",
+        "facebook": "3-5, conversational style",
+        "linkedin": "3-5, industry-focused",
+        "tiktok": "4-6, trending + niche"
+      }
+    }
+  },
+  "content_pillars": [
+    {
+      "pillar": "Destination Storytelling",
+      "description": "Transport audiences to WanderLux destinations through vivid narratives, stunning visuals, and insider knowledge.",
+      "content_ratio": "40%",
+      "examples": ["Destination spotlights", "Day-in-the-life itineraries", "Seasonal guides", "Photo essays"]
+    },
+    {
+      "pillar": "Sustainable Luxury",
+      "description": "Showcase our commitment to responsible travel and how luxury and sustainability coexist.",
+      "content_ratio": "20%",
+      "examples": ["Eco-lodge features", "Carbon offset stories", "Local partnership spotlights", "Conservation updates"]
+    },
+    {
+      "pillar": "Guest Experiences",
+      "description": "Share authentic traveler stories, testimonials, and user-generated content.",
+      "content_ratio": "20%",
+      "examples": ["Guest testimonials", "UGC reposts", "Before/after transformations", "Anniversary trip stories"]
+    },
+    {
+      "pillar": "Behind the Scenes",
+      "description": "Humanize the brand by showcasing the team, planning process, and partner relationships.",
+      "content_ratio": "10%",
+      "examples": ["Team introductions", "Trip planning process", "Local guide interviews", "Office culture"]
+    },
+    {
+      "pillar": "Travel Education",
+      "description": "Position WanderLux as a trusted authority with practical travel advice and cultural insights.",
+      "content_ratio": "10%",
+      "examples": ["Packing guides", "Cultural etiquette tips", "Photography tutorials", "Wellness travel advice"]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# pin versions to avoid breaking changes while Agent Framework is in preview
+agent-framework-azure-ai==1.0.0b260107
+agent-framework-core==1.0.0b260107
+azure-ai-agentserver-core==1.0.0b10
+azure-ai-agentserver-agentframework==1.0.0b10
+azure-identity
+azure-keyvault-secrets
+python-dotenv
+pydantic
+debugpy
+agent-dev-cli
+fastapi
+uvicorn[standard]
+websockets
+httpx
+
+# Enterprise readiness — Evaluation
+azure-ai-evaluation
+
+# Enterprise readiness — Monitoring & Observability
+opentelemetry-sdk
+azure-monitor-opentelemetry-exporter
+
+# Testing
+pytest
